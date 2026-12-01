@@ -1,0 +1,30 @@
+@'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Local datasets
+data/raw/*
+data/processed/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep experimental results
+!results/
+!results/metrics.csv
+!results/figures/
+!results/figures/*.png
+'@ | Set-Content .gitignore

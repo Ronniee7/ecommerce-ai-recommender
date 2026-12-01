@@ -1,0 +1,33 @@
+# AI-Based E-Commerce Product Recommendation System
+
+## Project Overview
+
+An AI-powered product recommendation system
+that applies machine learning techniques to
+recommend relevant products to e-commerce customers.
+
+## Recommendation Approaches
+
+1. Popularity-Based Filtering
+2. Content-Based Filtering
+3. Item-Based Collaborative Filtering
+
+## Technologies
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib
+
+## Dataset
+
+UCI Online Retail Dataset.
+
+## Evaluation
+
+- Precision@5
+- Recall@5
+- Catalog Coverage
+- Recommendation Response Time
